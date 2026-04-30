@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechNova - Eletrônicos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">TechNova</div>
+            <div class="controls">
+                <select id="language-selector">
+                    <option value="pt">Português</option>
+                    <option value="es">Español</option>
+                    <option value="en">English</option>
+                </select>
+                <button id="theme-toggle">🌓</button>
+                <div class="cart-icon">🛒 <span id="cart-count">0</span></div>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section id="hero">
+            <h1 data-i18n="hero-title">Tecnologia de Ponta</h1>
+            <p data-i18n="hero-subtitle">Inovação que transforma o seu dia a dia.</p>
+        </section>
+        <section class="product-grid">
+            <div class="product-card" data-id="t1">
+                <div class="product-image">💻</div>
+                <h3 data-i18n="prod1-name">Laptop Pro 16</h3>
+                <p class="price">R$ 8.499,00</p>
+                <button class="add-to-cart" data-i18n="add-to-cart">Adicionar</button>
+            </div>
+            <div class="product-card" data-id="t2">
+                <div class="product-image">📱</div>
+                <h3 data-i18n="prod2-name">Smartphone X</h3>
+                <p class="price">R$ 4.299,00</p>
+                <button class="add-to-cart" data-i18n="add-to-cart">Adicionar</button>
+            </div>
+            <div class="product-card" data-id="t3">
+                <div class="product-image">🎧</div>
+                <h3 data-i18n="prod3-name">Fone Noise Cancelling</h3>
+                <p class="price">R$ 1.299,00</p>
+                <button class="add-to-cart" data-i18n="add-to-cart">Adicionar</button>
+            </div>
+        </section>
+    </main>
+    <div id="cart-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2 data-i18n="cart-title">Carrinho</h2>
+            <div id="cart-items"></div>
+            <div class="cart-total"><span data-i18n="total">Total</span>: <span id="total-price">R$ 0,00</span></div>
+            <button id="checkout-btn" data-i18n="checkout">Finalizar</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
